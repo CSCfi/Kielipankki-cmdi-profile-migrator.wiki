@@ -1,4 +1,4 @@
-There are some things that turned out to be unclear when implementing, listed below organized under headings depicting the tab-level elements. A common thing is that many restrictions on the number of elements have gotten stricter, meaning that we would need to either add metadata or drop something that was there earlier.
+There are some things that turned out to be unclear when implementing, listed below organized under headings depicting the tab-level elements. A common thing is that many restrictions on the number of elements have gotten stricter, meaning that we would need to either add metadata or drop something that was there earlier. When automatic conversion to a valid record is not possible without discarding or making up data, an element with TODO is added (these all should fail the validation, as there's e.g. just a surname for a person but the other fields are missing).
 
 ## identificationInfo
 
