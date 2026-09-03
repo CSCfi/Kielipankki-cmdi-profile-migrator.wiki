@@ -62,16 +62,19 @@ CC-licenses now have automatically inserted URLs to 4.0 licenses (except zero, w
 
 The old profile allowed more than one license, while the new one requires exactly one. When the original data had multiple, just a TODO note is inserted.
 
-(MM: sounds reasonable.)
+3.9.: 
+- All licenses links must be followed from ResourceDocumentationInfo (structured, unstructured) mostly URNs preceded by "Lisenssi" and/or "License". The laundry tags can be extracted from the title, also the language (mostly?) The links should always lead to our (kielipankki.fi) license pages. If not present, the whole LicenseInfo attribute is left blank.
+- licenseInfo: allow for more than one element.
+
 
 Execution location is not present in the new profile: do we just drop the data there?
 
-(MM: should that be "API" if applicable?)
+3.9.: review list and either drop without replacement or replace with resourceProxy and/or distributionAccessMedium. 
 
 ### rightholder role
 RightholderOrganization requires "rightHolder" as the role, whereas rightholderPerson requires "rightholder": I suppose both of them should have the same capitalization?
 
-(MM: yes)
+3.9.: yes, use "rightHolder" and "rightHolderOrganization" and "rightHolderPerson" (if other elements are found: use "camelCase")
 
 ### copyrightInfo
 We don't have data for the mandatory copyrightStatus in the source records, so those are just filled in with unknown status and "Copyright status not specified in original record." in the description text. Do we want to do something else to them?
