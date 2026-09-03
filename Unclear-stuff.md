@@ -13,8 +13,12 @@ The definition says that there must be 0-1 shortnames, but the documentation str
             </xs:element>
 ```
 
+(MM: I think the shortname should be language independent, to avoid confusion, so the spec is correct. If the old MD has multiple, use the "en" version)
+
 ### citationInfo
 At least based on my sample of records for manual verification, it seems that it's rare to have actual citation instructions in attributionText, and instead they are often placed in unstructured documentation. It's somewhat challenging to reliably capture them from there, but do we want to e.g. generate portal citaiton instructions links?
+
+(MM: I think yes, it should be possible using the PID.)
 
 ## distributionInfo
 
@@ -26,11 +30,15 @@ There's also one record (https://clarino.uib.no/comedi/editor/lb-2019082801) tha
 
 We have some records whose medium is hardDisk (e.g. https://clarino.uib.no/comedi/editor/lb-2016031703), CD-ROM or DVD-R (https://clarino.uib.no/comedi/editor/lb-20140730179). Those just go into the "other" bin now.
 
+(MM: +1 from me.)
+
 ### availability
 available-unrestrictedUse -> Available
 available-restrictedUse -> Available
 notAvailableThroughMetaShare -> ??? (Archived? Removed?)
 underNegotiation -> Preliminary
+
+(MM: notAvailable: hopefully not too many cases. Could be Archived or Removed.)
 
 ### licenseInfo
 Help says "Information on licences for the resource; can be repeated to allow for different modes of access and restrictions of use (e.g. free for academic use, on-a-fee basis for commercial use, download of a sample for free use etc.)" but it can't really be repeated any more.
@@ -39,24 +47,40 @@ CC-licenses now have automatically inserted URLs to 4.0 licenses (except zero, w
 
 The old profile allowed more than one license, while the new one requires exactly one. When the original data had multiple, just a TODO note is inserted.
 
+(MM: sounds reasonable.)
+
 Execution location is not present in the new profile: do we just drop the data there?
+
+(MM: should that be "API" if applicable?)
 
 ### rightholder role
 RightholderOrganization requires "rightHolder" as the role, whereas rightholderPerson requires "rightholder": I suppose both of them should have the same capitalization?
 
+(MM: yes)
+
 ### copyrightInfo
 We don't have data for the mandatory copyrightStatus in the source records, so those are just filled in with unknown status and "Copyright status not specified in original record." in the description text. Do we want to do something else to them?
+
+(MM: ?)
 
 ## metadataInfo
 Nearly half of our records (e.g. lb-2024102501) have more than one metadataCreator, whereas the new profile only allows a single metadata creator. Those need to be resolved manually (or the profile adjusted?). The old data does not have metadataCurators, so neither does the new data: I guess we want to specify some blanket set of curators and add them to all our records?
 
+(MM: was that maybe an oversight? Should we allow multiple creators?)
+
 Interestingly, all other person/organizationInfo come with a role, but these don't: is that intentional?
+
+(MM: ?)
 
 ## validationInfo
 This is not present in _any_ of our records, so I ignored it in the XSLT.
 
+(MM: +1)
+
 ## resourceCreationInfo
 Previously 0-1 creator person/organization are now 1-1, so many records require some loving. The new profile requires fundingProject, which we only have for a couple of our old records. Together these render most of our records not valid with the current conversion.
+
+(MM: funding should be made optional)
 
 ## relationInfo
 I played the relationInfo mapping somewhat by the ear. These cover most of the cases:
@@ -81,5 +105,9 @@ but there are some that go into the "other" category:
 - HasMetadata
 - IsMetadataFor
 
+(MM: uuh, history! Can likely be manually fixed.)
+
 ## misc
 Two records have MdSelfLink starting with https(s)://, whereas all others are just urn:nbn:.... These are lb-2024121301 and lb-2025022201, do we want to un-http them?
+
+(MM: yes)
