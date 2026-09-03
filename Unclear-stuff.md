@@ -71,6 +71,80 @@ Execution location is not present in the new profile: do we just drop the data t
 
 3.9.: review list and either drop without replacement or replace with resourceProxy and/or distributionAccessMedium. 
 
+Records with execution location (all records, not only corpora):
+ - https://clarino.uib.no/comedi/editor/lb-201405274
+ - https://clarino.uib.no/comedi/editor/lb-201405278
+ - https://clarino.uib.no/comedi/editor/lb-2014073012
+ - https://clarino.uib.no/comedi/editor/lb-2014073013
+ - https://clarino.uib.no/comedi/editor/lb-2014073014
+ - https://clarino.uib.no/comedi/editor/lb-20140730142
+ - https://clarino.uib.no/comedi/editor/lb-20140730149
+ - https://clarino.uib.no/comedi/editor/lb-2014073015
+ - https://clarino.uib.no/comedi/editor/lb-20140730155
+ - https://clarino.uib.no/comedi/editor/lb-2014073016
+ - https://clarino.uib.no/comedi/editor/lb-20140730160
+ - https://clarino.uib.no/comedi/editor/lb-2014073017
+ - https://clarino.uib.no/comedi/editor/lb-20140730176
+ - https://clarino.uib.no/comedi/editor/lb-20140730178
+ - https://clarino.uib.no/comedi/editor/lb-2014073020
+ - https://clarino.uib.no/comedi/editor/lb-2014073022
+ - https://clarino.uib.no/comedi/editor/lb-2014073023
+ - https://clarino.uib.no/comedi/editor/lb-2014073024
+ - https://clarino.uib.no/comedi/editor/lb-2014073025
+ - https://clarino.uib.no/comedi/editor/lb-2014073027
+ - https://clarino.uib.no/comedi/editor/lb-2014073028
+ - https://clarino.uib.no/comedi/editor/lb-2014073037
+ - https://clarino.uib.no/comedi/editor/lb-201407304
+ - https://clarino.uib.no/comedi/editor/lb-2014073040
+ - https://clarino.uib.no/comedi/editor/lb-2014073042
+ - https://clarino.uib.no/comedi/editor/lb-2014073053
+ - https://clarino.uib.no/comedi/editor/lb-2014073056
+ - https://clarino.uib.no/comedi/editor/lb-2014073057
+ - https://clarino.uib.no/comedi/editor/lb-2014073058
+ - https://clarino.uib.no/comedi/editor/lb-2014073059
+ - https://clarino.uib.no/comedi/editor/lb-201407306
+ - https://clarino.uib.no/comedi/editor/lb-2014073060
+ - https://clarino.uib.no/comedi/editor/lb-2014073061
+ - https://clarino.uib.no/comedi/editor/lb-2014073062
+ - https://clarino.uib.no/comedi/editor/lb-2014073063
+ - https://clarino.uib.no/comedi/editor/lb-2014073066
+ - https://clarino.uib.no/comedi/editor/lb-2014073067
+ - https://clarino.uib.no/comedi/editor/lb-2014073069
+ - https://clarino.uib.no/comedi/editor/lb-2014073070
+ - https://clarino.uib.no/comedi/editor/lb-2014073072
+ - https://clarino.uib.no/comedi/editor/lb-2014073084
+ - https://clarino.uib.no/comedi/editor/lb-2014090802
+ - https://clarino.uib.no/comedi/editor/lb-2014100302
+ - https://clarino.uib.no/comedi/editor/lb-201411261
+ - https://clarino.uib.no/comedi/editor/lb-201411262
+ - https://clarino.uib.no/comedi/editor/lb-201411263
+ - https://clarino.uib.no/comedi/editor/lb-2015021301
+ - https://clarino.uib.no/comedi/editor/lb-201508301
+ - https://clarino.uib.no/comedi/editor/lb-2016011101
+ - https://clarino.uib.no/comedi/editor/lb-2016042406
+ - https://clarino.uib.no/comedi/editor/lb-2016042501
+ - https://clarino.uib.no/comedi/editor/lb-2016042504
+ - https://clarino.uib.no/comedi/editor/lb-2016042602
+ - https://clarino.uib.no/comedi/editor/lb-2016042603
+ - https://clarino.uib.no/comedi/editor/lb-2016042604
+ - https://clarino.uib.no/comedi/editor/lb-2016042608
+ - https://clarino.uib.no/comedi/editor/lb-2016042610
+ - https://clarino.uib.no/comedi/editor/lb-2016042611
+ - https://clarino.uib.no/comedi/editor/lb-2016042613
+ - https://clarino.uib.no/comedi/editor/lb-2016042614
+ - https://clarino.uib.no/comedi/editor/lb-2016042701
+ - https://clarino.uib.no/comedi/editor/lb-2016042702
+ - https://clarino.uib.no/comedi/editor/lb-2016042704
+ - https://clarino.uib.no/comedi/editor/lb-2016050207
+ - https://clarino.uib.no/comedi/editor/lb-2016050213
+ - https://clarino.uib.no/comedi/editor/lb-2016050301
+ - https://clarino.uib.no/comedi/editor/lb-2016050302
+ - https://clarino.uib.no/comedi/editor/lb-2016050901
+ - https://clarino.uib.no/comedi/editor/lb-2016090601
+ - https://clarino.uib.no/comedi/editor/lb-2016102401
+ - https://clarino.uib.no/comedi/editor/lb-2017030801
+ - https://clarino.uib.no/comedi/editor/lb-2022020101
+
 ### rightholder role
 RightholderOrganization requires "rightHolder" as the role, whereas rightholderPerson requires "rightholder": I suppose both of them should have the same capitalization?
 
