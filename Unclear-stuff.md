@@ -42,6 +42,19 @@ underNegotiation -> Preliminary
 
 (MM: notAvailable: use "Removed", except for existing corpora then use "Available")
 
+Records that are "notAvailableThroughMetaShare" (not all corpora):
+ - https://clarino.uib.no/comedi/editor/lb-20140730103
+ - https://clarino.uib.no/comedi/editor/lb-20140730105
+ - https://clarino.uib.no/comedi/editor/lb-20140730113
+ - https://clarino.uib.no/comedi/editor/lb-20140730116
+ - https://clarino.uib.no/comedi/editor/lb-20140730117
+ - https://clarino.uib.no/comedi/editor/lb-20140730121
+ - https://clarino.uib.no/comedi/editor/lb-20140730128
+ - https://clarino.uib.no/comedi/editor/lb-2014073055
+ - https://clarino.uib.no/comedi/editor/lb-2014073088
+ - https://clarino.uib.no/comedi/editor/lb-2014073095
+ - https://clarino.uib.no/comedi/editor/lb-2016110801
+
 ### licenseInfo
 Help says "Information on licences for the resource; can be repeated to allow for different modes of access and restrictions of use (e.g. free for academic use, on-a-fee basis for commercial use, download of a sample for free use etc.)" but it can't really be repeated any more.
 
