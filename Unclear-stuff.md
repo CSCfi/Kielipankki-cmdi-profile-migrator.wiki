@@ -153,26 +153,27 @@ RightholderOrganization requires "rightHolder" as the role, whereas rightholderP
 ### copyrightInfo
 We don't have data for the mandatory copyrightStatus in the source records, so those are just filled in with unknown status and "Copyright status not specified in original record." in the description text. Do we want to do something else to them?
 
-(MM: ?)
+3.9.: Default: "In Copyright" (check spelling)
 
 ## metadataInfo
 Nearly half of our records (e.g. lb-2024102501) have more than one metadataCreator, whereas the new profile only allows a single metadata creator. Those need to be resolved manually (or the profile adjusted?). The old data does not have metadataCurators, so neither does the new data: I guess we want to specify some blanket set of curators and add them to all our records?
 
-(MM: was that maybe an oversight? Should we allow multiple creators?)
-
 Interestingly, all other person/organizationInfo come with a role, but these don't: is that intentional?
 
-(MM: ?)
+3.9.: 
+- MetadataCreator : remove Element. MetadataCurator: Make Person optional, add optional Affiliation, also add Organization
+- During conversion: Replace all Creator/Curator fields with Organization: Mietta to give details. ("FIN-CLARIN"...)
+- no role needed.
 
 ## validationInfo
 This is not present in _any_ of our records, so I ignored it in the XSLT.
 
-(MM: +1)
+3.9.: +5
 
 ## resourceCreationInfo
 Previously 0-1 creator person/organization are now 1-1, so many records require some loving. The new profile requires fundingProject, which we only have for a couple of our old records. Together these render most of our records not valid with the current conversion.
 
-(MM: funding should be made optional)
+3.9.: creator person/organization needs to be 0...n (one is needed, but we don't know which one) fundingProject should be 0..n
 
 ## relationInfo
 I played the relationInfo mapping somewhat by the ear. These cover most of the cases:
@@ -197,9 +198,9 @@ but there are some that go into the "other" category:
 - HasMetadata
 - IsMetadataFor
 
-(MM: uuh, history! Can likely be manually fixed.)
+3.9.: mapping accepted. Martin to check "HasMetadata" and friend.
 
 ## misc
 Two records have MdSelfLink starting with https(s)://, whereas all others are just urn:nbn:.... These are lb-2024121301 and lb-2025022201, do we want to un-http them?
 
-(MM: yes)
+3.9.: yes,please.
