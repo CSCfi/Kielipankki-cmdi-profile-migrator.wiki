@@ -12,13 +12,13 @@ The definition says that there must be 0-1 shortnames, but the documentation str
               </xs:annotation>
             </xs:element>
 ```
-
-(MM: I think the shortname should be language independent, to avoid confusion, so the spec is correct. If the old MD has multiple, use the "en" version)
+03.09: There should bem only one resourceShortName, ignore language codes in old data. Update:
+<xs:documentation>The short form (abbreviation, acronym etc.) used to identify the resource.</xs:documentation>
 
 ### citationInfo
 At least based on my sample of records for manual verification, it seems that it's rare to have actual citation instructions in attributionText, and instead they are often placed in unstructured documentation. It's somewhat challenging to reliably capture them from there, but do we want to e.g. generate portal citaiton instructions links?
 
-(MM: I think yes, it should be possible using the PID.)
+Decision: Anni to identify records with existing citation instructions, either the automatic "...viittaus" or  free text in unstructuredDocumentation/attributionText. Records with citation instructions should get the generic links of the form https://www.kielipankki.fi/viittaus/?key=urn:nbn:fi:lb-2023062101&lang=en/fi Anni will discuss unclear cases with UH.
 
 ## distributionInfo
 
@@ -30,7 +30,9 @@ There's also one record (https://clarino.uib.no/comedi/editor/lb-2019082801) tha
 
 We have some records whose medium is hardDisk (e.g. https://clarino.uib.no/comedi/editor/lb-2016031703), CD-ROM or DVD-R (https://clarino.uib.no/comedi/editor/lb-20140730179). Those just go into the "other" bin now.
 
-(MM: +1 from me.)
+3.9.:
+- Data on Roihu to be tagged as "Computing Environment" (was "Commandline") and with https://urn.fi/urn:nbn:fi:lb-202... (accessible via URN ) as Landing Page.
+- If a dataset has many locations, we add that information to the description. There is no need for a separate attribute.
 
 ### availability
 available-unrestrictedUse -> Available
@@ -38,7 +40,7 @@ available-restrictedUse -> Available
 notAvailableThroughMetaShare -> ??? (Archived? Removed?)
 underNegotiation -> Preliminary
 
-(MM: notAvailable: hopefully not too many cases. Could be Archived or Removed.)
+(MM: notAvailable: use "Removed", except for existing corpora then use "Available")
 
 ### licenseInfo
 Help says "Information on licences for the resource; can be repeated to allow for different modes of access and restrictions of use (e.g. free for academic use, on-a-fee basis for commercial use, download of a sample for free use etc.)" but it can't really be repeated any more.
